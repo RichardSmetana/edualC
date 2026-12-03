@@ -148,3 +148,14 @@ Die Demo schreibt ihre Ergebnisse nach `runs/demo`. Modellgestützte Benchmarks 
 3. Nach der Einreichung berücksichtigt das Verzeichnis neue Commits des gewählten Branches oder Tags. Dabei läuft zusätzlich ein Sicherheitsscan.
 
 [Offizielle Checkliste mit Befunden und Abhilfen](https://claude.com/docs/plugins/pre-submission-checklist) · [Entwicklerportal](https://claude.ai/directory/manage)
+
+## Projektinformationen und Mitarbeit
+
+| Feld | Angabe |
+|---|---|
+| Zielgruppe | Deutschsprachige Entwickler und Administratoren, die Claude Code einrichten oder erweitern |
+| Projektpflege | [Richard Smetana](https://github.com/RichardSmetana) |
+| Korrekturen und Ergänzungen | [Issue eröffnen](https://github.com/RichardSmetana/edualC/issues/new) oder einen Pull Request mit Quelle und betroffener Claude-Code-Version einreichen |
+| Lizenz | [MIT](LICENSE) |
+
+Die eigenen Texte und Beispiele dieses Repositorys dürfen auch kommerziell genutzt, verändert und weitergegeben werden. Bei Kopien oder wesentlichen Auszügen müssen der Copyright- und der Lizenzhinweis erhalten bleiben. Für die verlinkten Drittprojekte gelten deren jeweilige Lizenzen.
