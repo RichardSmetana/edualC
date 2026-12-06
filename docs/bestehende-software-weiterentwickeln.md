@@ -25,6 +25,12 @@ Wähle für den ersten Durchgang eine Aufgabe, die ein Benutzer tatsächlich erl
 | Wirken zwei Menüpunkte redundant? | Ziel, Parameter, Filter, Berechtigungen und Rücksprungverhalten vergleichen, bevor ein Zugang entfällt. |
 | Ist die Oberfläche besser bedienbar? | Eine typische Aufgabe vor und nach der Änderung durchführen. Klickwege, Tastaturfokus, Verständlichkeit von Fehlern und Bedienung bei kleiner Fensterbreite prüfen. Screenshots unter gleichen Bedingungen ergänzen den Funktionstest. |
 
+### Führt die Kennzahl zur richtigen Liste?
+
+Wenn eine Übersichtskarte „3 offene Vorgänge“ anzeigt, können in der Zielliste trotzdem drei falsche Datensätze stehen. Ein belastbarer Browser-Test verwendet gemischte Beispieldaten mit bekannten IDs. Er setzt zunächst störende Filter, klickt auf die Karte und vergleicht Anzahl **und** IDs mit den erwarteten Vorgängen. Fehlende, zusätzliche und doppelte IDs getrennt ausgeben. Bei paginierten Listen unterscheiden, ob die Kennzahl alle Treffer oder nur die aktuelle Seite zählt.
+
+Einen Direktlink in einem neuen Tab desselben Browserkontexts als erste Adresse laden. So bleiben dauerhaft gespeicherte Filter erhalten, ohne dass ein vorheriger Aufruf der Zielroute sie schon bereinigt hat. Prüfen, welche Filter tatsächlich gespeichert werden. Ein nur im Arbeitsspeicher gehaltener Filter lässt sich beim Kartenklick im ursprünglichen Tab testen.
+
 ## Werkzeuge nach Bedarf einsetzen
 
 - **Superpowers** unterstützt die Planung größerer Änderungen und die systematische Fehlersuche. Für einen isolierten Fehler genügen häufig Reproduktion, Test und Korrektur. [Projekt und Installation](https://github.com/obra/superpowers)
