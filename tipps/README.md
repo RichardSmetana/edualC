@@ -4,6 +4,7 @@ Wähle die Frage, die du gerade lösen möchtest.
 
 | Eintrag | Wann hilft er? |
 |---|---|
+| [Erste Claude-Code-Sitzung im Projekt](erste-sitzung.md) | Startbefehle, Testumgebung und ersten Prüfschritt aus den Projektdateien ermitteln |
 | [Bestehende Software weiterentwickeln](../docs/bestehende-software-weiterentwickeln.md) | Istzustand erfassen, Fehler reproduzieren, UI testen und eine Änderung abnehmen |
 | [Wissen über Sitzungen erhalten](../docs/bestehende-software-weiterentwickeln.md#wissen-über-sitzungen-erhalten) | Projektregeln, Entscheidungen und Übergaben festhalten |
 | [Tokenverbrauch begrenzen](../docs/bestehende-software-weiterentwickeln.md#tokenverbrauch-begrenzen) | Weniger Kontext laden und Tests gezielt ausführen |
