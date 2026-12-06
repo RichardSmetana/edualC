@@ -29,4 +29,13 @@ Ein brauchbares Ergebnis nennt einen Startpunkt, den Wortlaut eines tatsächlich
 
 Projektspezifische Pfade, Befunde und Prüfprotokolle gehören in das jeweilige Projekt. In einer öffentlichen Tippsammlung genügt die übertragbare Methode. Eine Aussage als „getestet“ kennzeichnen, sobald der entsprechende Lauf und sein Ergebnis vorliegen.
 
+## Den ersten Testlauf bestätigen
+
+1. Einen kleinen Test mit festen Beispieldaten wählen. Testskript und eingebundene Module auf Datei-, Datenbank- und Netzwerkzugriffe prüfen.
+2. Im vorgesehenen Arbeitsverzeichnis den tatsächlich verwendeten Interpreter mit seiner Versionsabfrage prüfen. Ein Beispielpfad aus einer README kann auf dem eigenen Rechner abweichen.
+3. Genau dieses Skript starten. Ausgabe und Prozess-Exit-Code gemeinsam auswerten. In PowerShell steht der Exit-Code eines direkt aufgerufenen Programms unmittelbar danach in `$LASTEXITCODE`.
+4. Den geprüften Aufruf mit Arbeitsverzeichnis und erwartbarem Ergebnis in den Projektanweisungen festhalten. Rechnergebundene Installationspfade als lokale Beispiele kennzeichnen.
+
+Ein erfolgreicher Test bestätigt die abgedeckten Fälle. Vor einem Sammellauf die übrigen Skripte und ihre Datenziele einzeln prüfen. Eine temporäre Datenbank oder ein Testserver muss tatsächlich konfiguriert sein.
+
 [Weiter zum Entwicklungsablauf](../docs/bestehende-software-weiterentwickeln.md) · [Weitere Tipps](README.md)
