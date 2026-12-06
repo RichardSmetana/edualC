@@ -30,7 +30,7 @@ Wähle für den ersten Durchgang eine Aufgabe, die ein Benutzer tatsächlich erl
 - **Superpowers** unterstützt die Planung größerer Änderungen und die systematische Fehlersuche. Für einen isolierten Fehler genügen häufig Reproduktion, Test und Korrektur. [Projekt und Installation](https://github.com/obra/superpowers)
 - **Playwright CLI** eignet sich für die interaktive Prüfung von Weboberflächen. Einen dauerhaft wichtigen Benutzerweg als automatisierten Test im Projekt ablegen und in CI ausführen. Bei APIs, CLI- oder Desktopprogrammen die bereits vorhandenen Testwerkzeuge der Plattform verwenden. [Playwright CLI](https://github.com/microsoft/playwright-cli)
 - **Claude Codes `/code-review`** eignet sich für einen zweiten Blick auf folgenreiche Änderungen, etwa an Berechtigungen oder Datenhaltung. Die Befunde anhand von Code und Tests prüfen. [Befehlsreferenz](https://code.claude.com/docs/en/commands)
-- **Taste Skill** kann bei einem abgegrenzten Webdesign-Durchgang helfen. **Ponytail** ist sinnvoll, wenn kleine Aufträge regelmäßig zu großen Umbauten führen. **unlazy** unterstützt vertiefte Untersuchungen. **claude-mem** hilft bei der Suche nach früherem Sitzungskontext. Diese Erweiterungen einzeln ergänzen, sobald ein konkreter Bedarf besteht. [Plugins und Skills der Praxisreferenz](../README.md)
+- **Taste Skill** kann bei einem abgegrenzten Webdesign-Durchgang helfen. **Ponytail** ist sinnvoll, wenn kleine Aufträge regelmäßig zu großen Umbauten führen. **unlazy** unterstützt vertiefte Untersuchungen. **claude-mem** hilft bei der Suche nach früherem Sitzungskontext. Diese Erweiterungen einzeln ergänzen, sobald ein konkreter Bedarf besteht. [Plugins](../plugins/README.md) · [Skills](../skills/README.md)
 
 ## Wissen über Sitzungen erhalten
 

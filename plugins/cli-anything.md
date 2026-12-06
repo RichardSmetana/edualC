@@ -1,0 +1,21 @@
+# CLI-Anything
+
+Bestehende Software per Kommandozeile steuern.
+
+Das Plugin analysiert den Quellcode einer Anwendung und erzeugt eine dazu passende CLI. So kann ein Agent wiederkehrende Bedienabläufe skripten. Unter Windows nennt das Projekt Git for Windows oder WSL als Voraussetzung für seine Bash-Aufrufe.
+
+```text
+/plugin marketplace add HKUDS/CLI-Anything
+/plugin install cli-anything
+```
+
+**Konkretes Beispiel mit GIMP:** Im Terminal zuerst den Quellcode holen und Claude im übergeordneten Verzeichnis starten.
+
+```sh
+git clone https://gitlab.gnome.org/GNOME/gimp.git gimp
+claude
+```
+
+Danach in Claude Code `/cli-anything ./gimp` eingeben. Erkennt eine ältere Version den Befehl trotz geladenem Plugin nicht, dokumentiert das Projekt die Form `/cli-anything:cli-anything ./gimp`. [Repository und Schnellstart](https://github.com/HKUDS/CLI-Anything)
+
+[Zur Bereichsübersicht](README.md)
