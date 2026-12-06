@@ -6,6 +6,7 @@ Deutschsprachige Anleitung zu fünf Slash-Befehlen, vier Plugins, drei Agent Ski
 
 | Gesucht | Abschnitt |
 |---|---|
+| Bestehende Software analysieren, testen und schrittweise verbessern | [Praxisleitfaden mit kopierbaren Arbeitsaufträgen](docs/bestehende-software-weiterentwickeln.md) |
 | Diagnose, Nutzungsstatistik, Speicher | [Slash-Befehle](#slash-befehle) |
 | claude-mem, Ponytail, Superpowers, CLI-Anything | [Plugins](#plugins) |
 | Taste Skill, unlazy, watermarks-remover | [Einzelne Skills](#einzelne-skills) |
