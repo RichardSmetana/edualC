@@ -1,6 +1,6 @@
 # Plugins
 
-Jede Projektseite beschreibt den Einsatzzweck und die Installation. Gib die `/plugin`-Zeilen einzeln in Claude Code ein.
+Jede Projektseite beschreibt den Einsatzzweck und die Installation. Gib die `/plugin`-Zeilen einzeln in der interaktiven Claude-Code-CLI ein. [Bei Problemen im Windows-Code-Tab hilft der Vergleich mit PowerShell](../tipps/windows-plugin-fehlt.md).
 
 [Skills und Plugins unter Windows installieren](../tipps/windows-skills-plugins.md) · Menüwege, ZIP und Explorer
 

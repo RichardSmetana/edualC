@@ -4,7 +4,7 @@ Der Skill `design-taste-frontend` unterstützt die Gestaltung von Unternehmenswe
 
 ## Installation
 
-Wähle einen der beiden Wege. Für das Plugin gib diese Zeilen einzeln in Claude Code ein.
+Wähle einen der beiden Wege. Für das Plugin gib diese Zeilen einzeln in der interaktiven Claude-Code-CLI ein. Fehlt `/plugin` im Code-Tab, nutze für dieselbe Installation die [PowerShell-Anleitung für Taste Skill](../tipps/windows-plugin-fehlt.md#taste-skill).
 
 ```text
 /plugin marketplace add Leonxlnx/taste-skill

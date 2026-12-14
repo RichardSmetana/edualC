@@ -6,7 +6,7 @@ Geprüft wurden die von der [Startseite](../README.md) aus verlinkten Markdown-S
 
 | Bereich | Grundlage und Ergebnis |
 |---|---|
-| [Windows](../tipps/windows-skills-plugins.md) | Anthropic beschreibt mehrere Menüvarianten. Konto-Upload, lokale Skill-Ordner und Plugin-Geltungsbereiche sind getrennt erklärt. |
+| [Windows](../tipps/windows-skills-plugins.md) | Anthropic beschreibt mehrere Menüvarianten. Konto-Upload, lokale Skill-Ordner und Plugin-Geltungsbereiche sind getrennt erklärt. Die [Windows-Fehlersuche](../tipps/windows-plugin-fehlt.md) unterscheidet Registrierung, Installation und Aktivierung. |
 | [Befehle](../befehle/README.md) | Die offizielle Referenz bestätigt die vier Einträge zu Diagnose, Skill-Nutzung, Bericht und Verbrauch. Für `consolidate-memory` ersetzt das Projekt von Myra Agents eine unpassende Quelle. Der Skill ist als Drittanbieterangebot gekennzeichnet. |
 | [Plugins](../plugins/README.md) | Installationsnamen und Beispiele mit den Projektanleitungen abgeglichen. Der GIMP-Klon folgt der Entwickleranleitung einschließlich Submodulen. |
 | [Skills](../skills/README.md) | Skill-Namen und Installationswege geprüft. Bei `remove-ai-marks` den separaten Dienst ergänzt. |

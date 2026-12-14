@@ -24,6 +24,7 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 
 ## Häufige Fragen
 
+- [Warum sehe ich den Marktplatz in PowerShell, aber das Plugin fehlt in Claude Desktop?](tipps/windows-plugin-fehlt.md)
 - [Wie installiere ich Skills und Plugins in der Windows-Oberfläche?](tipps/windows-skills-plugins.md)
 - [Wie entwickle ich eine bestehende Anwendung schrittweise weiter?](docs/bestehende-software-weiterentwickeln.md)
 - [Wie spare ich Tokens?](docs/bestehende-software-weiterentwickeln.md#tokenverbrauch-begrenzen)

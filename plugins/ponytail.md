@@ -4,7 +4,7 @@ Ponytail lenkt Claude auf vorhandene Funktionen, Standardbibliotheken und die kl
 
 ## Installation in Claude Code
 
-Gib die beiden Zeilen einzeln ein.
+Gib die beiden Zeilen einzeln in der interaktiven Claude-Code-CLI ein. Unter Windows kannst du [Ponytail direkt in PowerShell installieren](../tipps/windows-plugin-fehlt.md#ponytail) und dort den Installationsstatus prüfen.
 
 ```text
 /plugin marketplace add DietrichGebert/ponytail

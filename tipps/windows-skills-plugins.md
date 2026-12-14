@@ -46,7 +46,9 @@ Bei einem Download von GitHub entpackst du zuerst das Archiv. Suche den einzelne
 
 ## Wenn die Suche kein Ergebnis liefert
 
-Der Katalog hängt von den verfügbaren Marktplätzen und den Freigaben deiner Organisation ab. Die folgenden Projektseiten enthalten die jeweiligen Installationswege. Befehle mit `/plugin` gehören in Claude Code, Befehle mit `npm` oder `npx` ins Terminal.
+Der Katalog hängt von den verfügbaren Marktplätzen und den Freigaben deiner Organisation ab. Die folgenden Projektseiten enthalten die jeweiligen Installationswege. Gib `/plugin` in der interaktiven Claude-Code-CLI ein. `claude plugin`, `npm` und `npx` gehören ins Terminal.
+
+**Fehlt ein GitHub-Plugin im Code-Tab?** [Marktplatz und Installation in PowerShell getrennt prüfen](windows-plugin-fehlt.md).
 
 | Erweiterung | Besonderheit | Repository |
 |---|---|---|
