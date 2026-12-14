@@ -2,6 +2,8 @@
 
 Ein Skill beschreibt eine bestimmte Arbeitsweise. Die aufgeführten `npx`-Befehle laufen im Terminal und setzen Node.js mit npm voraus. Wähle im Installer bei Bedarf Claude Code als Zielagenten.
 
+[Skills und Plugins unter Windows installieren](../tipps/windows-skills-plugins.md) · Menüwege, ZIP und Explorer
+
 | Eintrag | Wann hilft er? |
 |---|---|
 | [Taste Skill](taste-skill.md) | Frontend-Gestaltung mit einheitlicher Typografie, Bildwahl und Layoutregeln |

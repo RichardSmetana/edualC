@@ -2,17 +2,17 @@
 
 Bestehende Software per Kommandozeile steuern.
 
-Das Plugin analysiert den Quellcode einer Anwendung und erzeugt eine dazu passende CLI. So kann ein Agent wiederkehrende Bedienabläufe skripten. Unter Windows nennt das Projekt Git for Windows oder WSL als Voraussetzung für seine Bash-Aufrufe.
+Das Plugin analysiert den Quellcode einer Anwendung und erzeugt eine dazu passende CLI. So kann ein Agent wiederkehrende Bedienabläufe skripten. Unter Windows nennt das Projekt Git for Windows für seine Bash-Aufrufe. Die WSL-Alternative des Projekts bezieht sich auf die Kommandozeile. Beachte die [Einschränkung für Desktop-Sitzungen](../tipps/windows-skills-plugins.md).
 
 ```text
 /plugin marketplace add HKUDS/CLI-Anything
 /plugin install cli-anything
 ```
 
-**Konkretes Beispiel mit GIMP:** Im Terminal zuerst den Quellcode holen und Claude im übergeordneten Verzeichnis starten.
+**Konkretes Beispiel mit GIMP:** Im Terminal zuerst [den Quellcode holen](https://developer.gimp.org/core/submit-patch/) und Claude im übergeordneten Verzeichnis starten.
 
 ```sh
-git clone https://gitlab.gnome.org/GNOME/gimp.git gimp
+git clone --recurse-submodules https://gitlab.gnome.org/GNOME/gimp gimp
 claude
 ```
 

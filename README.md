@@ -22,6 +22,7 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 
 ## Häufige Fragen
 
+- [Wie installiere ich Skills und Plugins in der Windows-Oberfläche?](tipps/windows-skills-plugins.md)
 - [Wie entwickle ich eine bestehende Anwendung schrittweise weiter?](docs/bestehende-software-weiterentwickeln.md)
 - [Wie spare ich Tokens?](docs/bestehende-software-weiterentwickeln.md#tokenverbrauch-begrenzen)
 - [Wie erinnert sich Claude in der nächsten Sitzung an Entscheidungen?](docs/bestehende-software-weiterentwickeln.md#wissen-über-sitzungen-erhalten)
@@ -33,7 +34,7 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 
 ## Projektinformationen und Mitarbeit
 
-Eigene Erkenntnisse lassen sich mit der [Anleitung für neue Einträge](CONTRIBUTING.md) ergänzen. Den Prüfstand der fünf oben verlinkten Erweiterungen findest du direkt im jeweiligen Artikel.
+Eigene Erkenntnisse lassen sich mit der [Anleitung für neue Einträge](CONTRIBUTING.md) ergänzen. Den Umfang der [Quellenprüfung](docs/quellenpruefung.md) und die Grenzen der Prüfung kannst du separat nachlesen.
 
 | Feld | Angabe |
 |---|---|

@@ -32,6 +32,6 @@ npx freellmapi doctor
 
 Am 14. Dezember 2026 mit der Projektdokumentation abgeglichen. Die Beispiele sind Vorschläge für den eigenen Test. Ein lokaler Installationstest steht aus.
 
-[Projekt](https://github.com/tashfeenahmed/freellmapi) · [CLI und Konfiguration](https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/cli/01-generators.md) · [Parallelbetrieb mit Claude-Abo](https://github.com/tashfeenahmed/freellmapi/discussions/1541)
+[Projekt](https://github.com/tashfeenahmed/freellmapi) · [CLI und Konfiguration](https://github.com/tashfeenahmed/freellmapi/blob/main/docs/en/cli/01-generators.md)
 
 [Zur Bereichsübersicht](README.md)

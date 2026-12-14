@@ -4,6 +4,7 @@ Wähle die Frage, die du gerade lösen möchtest.
 
 | Eintrag | Wann hilft er? |
 |---|---|
+| [Skills und Plugins unter Windows installieren](windows-skills-plugins.md) | Desktop-Menüs, ZIP-Upload, lokale Ordner und Geltungsbereiche |
 | [Erste Claude-Code-Sitzung im Projekt](erste-sitzung.md) | Startbefehle, Testumgebung und ersten Prüfschritt aus den Projektdateien ermitteln |
 | [Bestehende Software weiterentwickeln](../docs/bestehende-software-weiterentwickeln.md) | Istzustand erfassen, Fehler reproduzieren, UI testen und eine Änderung abnehmen |
 | [Wissen über Sitzungen erhalten](../docs/bestehende-software-weiterentwickeln.md#wissen-über-sitzungen-erhalten) | Projektregeln, Entscheidungen und Übergaben festhalten |
