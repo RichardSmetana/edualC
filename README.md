@@ -10,15 +10,17 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 | [Skills](skills/README.md) | Einzelne Arbeitsweisen für Gestaltung, Analyse und Dateiprüfung |
 | [Werkzeuge und Integrationen](werkzeuge/README.md) | Modell-Gateways und Forschungswerkzeuge |
 
+[Alle externen Repositories mit Direktlinks](docs/repositories.md)
+
 ## Welche Erweiterung passt zu meiner Aufgabe?
 
-| Aufgabe | Einstieg |
-|---|---|
-| Ein anderes Modell für eine Sitzung ausprobieren | [FreeLLMAPI](werkzeuge/freellmapi.md) |
-| Frühere Entscheidungen in Claude Code wiederfinden | [Claude-Mem](plugins/claude-mem.md) |
-| Einen Fehler mit möglichst wenig zusätzlichem Code beheben | [Ponytail](plugins/ponytail.md) |
-| Gespeicherte Beobachtungen mit mehreren Agenten nutzen | [Cavemem](werkzeuge/cavemem.md) · eigenständiges Projekt eingefroren |
-| Schrift und Layout im Browser vergleichen | [Taste Skill](skills/taste-skill.md) |
+| Aufgabe | Einstieg | Repository |
+|---|---|---|
+| Ein anderes Modell für eine Sitzung ausprobieren | [FreeLLMAPI](werkzeuge/freellmapi.md) | [GitHub](https://github.com/tashfeenahmed/freellmapi) |
+| Frühere Entscheidungen in Claude Code wiederfinden | [Claude-Mem](plugins/claude-mem.md) | [GitHub](https://github.com/thedotmack/claude-mem) |
+| Einen Fehler mit möglichst wenig zusätzlichem Code beheben | [Ponytail](plugins/ponytail.md) | [GitHub](https://github.com/DietrichGebert/ponytail) |
+| Gespeicherte Beobachtungen mit mehreren Agenten nutzen | [Cavemem](werkzeuge/cavemem.md) · eigenständiges Projekt eingefroren | [GitHub](https://github.com/JuliusBrussee/cavemem) |
+| Schrift und Layout im Browser vergleichen | [Taste Skill](skills/taste-skill.md) | [GitHub](https://github.com/Leonxlnx/taste-skill) |
 
 ## Häufige Fragen
 

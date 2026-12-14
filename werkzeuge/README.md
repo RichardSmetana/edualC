@@ -2,10 +2,10 @@
 
 Diese Projekte laufen außerhalb der Claude-Code-Sitzung. Auf den Projektseiten stehen Voraussetzungen, Terminalbefehle und Beispiele.
 
-| Eintrag | Wann hilft er? |
-|---|---|
-| [FreeLLMAPI](freellmapi.md) | Alternatives Modell-Backend einrichten |
-| [Cavemem](cavemem.md) | Lokales Gedächtnis mehrerer Coding-Agenten und Status des eingefrorenen Projekts |
-| [Google Harness²](harness2.md) | Agenten-Konfigurationen unter Linux vergleichen |
+| Eintrag | Wann hilft er? | Repository |
+|---|---|---|
+| [FreeLLMAPI](freellmapi.md) | Alternatives Modell-Backend einrichten | [GitHub](https://github.com/tashfeenahmed/freellmapi) |
+| [Cavemem](cavemem.md) | Lokales Gedächtnis mehrerer Coding-Agenten und Status des eingefrorenen Projekts | [GitHub](https://github.com/JuliusBrussee/cavemem) |
+| [Google Harness²](harness2.md) | Agenten-Konfigurationen unter Linux vergleichen | [GitHub](https://github.com/google-research/harness2) |
 
 [Zur Startseite](../README.md)

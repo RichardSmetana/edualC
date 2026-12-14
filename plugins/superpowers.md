@@ -4,7 +4,7 @@ Größere Änderungen planen, umsetzen und prüfen.
 
 Das Plugin bündelt Skills für Anforderungsklärung, Implementierungspläne, testgetriebene Entwicklung und systematisches Debugging. Beispielauftrag: „Plane die automatische Wiederverbindung meines BLE-MIDI-Empfängers. Kläre zuerst das Verhalten bei Verbindungsabbruch und lege dafür überprüfbare Tests fest.“
 
-Installation über Anthropics offiziellen Marketplace:
+Installation über [Anthropics offiziellen Marketplace](https://github.com/anthropics/claude-plugins-official):
 
 ```text
 /plugin install superpowers@claude-plugins-official

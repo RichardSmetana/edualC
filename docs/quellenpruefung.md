@@ -1,6 +1,6 @@
 # Quellenprüfung vom 14. Dezember 2026
 
-Geprüft wurden die von der [Startseite](../README.md) aus verlinkten Markdown-Seiten. Die Quellen stehen beim jeweiligen Thema. Von 37 verschiedenen externen Linkzielen ließen sich 34 direkt einsehen. Die drei übrigen sind unten aufgeführt. Links mit unterschiedlichen Abschnittsankern zählen separat.
+Geprüft wurden die von der [Startseite](../README.md) aus verlinkten Markdown-Seiten. Die Quellen stehen beim jeweiligen Thema. Von 50 verschiedenen externen Linkzielen ließen sich 46 direkt einsehen. Die vier übrigen sind unten aufgeführt. Links mit unterschiedlichen Abschnittsankern zählen separat.
 
 ## Was wurde abgeglichen?
 
@@ -13,8 +13,13 @@ Geprüft wurden die von der [Startseite](../README.md) aus verlinkten Markdown-S
 | [Werkzeuge](../werkzeuge/README.md) | Projektstatus von Cavemem, Demo von Harness² und CLI von FreeLLMAPI abgeglichen. Eine Diskussion mit einer Frage zum Parallelbetrieb wurde als Beleg entfernt. |
 | [Vorgehensweisen](../tipps/README.md) | Angaben zu Installation, Kontext, Projektwissen, Browserprüfung und Plugin-Einreichung mit den verlinkten Anleitungen verglichen. Die Beispielaufträge sind eigene Vorschläge. |
 
+## Repository-Links
+
+Das [Verzeichnis](repositories.md) enthält 27 direkt geprüfte GitHub-Repositories und ein GitLab-Projekt. Alle zehn Einzelartikel unter Plugins, Skills und Werkzeuge verlinken ihr jeweiliges Hauptprojekt. Auch in den drei Bereichsübersichten sind die Repositories direkt anklickbar.
+
 ## Grenzen
 
+- Die GitLab-Seite von GIMP ließ sich nicht direkt abrufen. Die [Entwickleranleitung von GIMP](https://developer.gimp.org/core/submit-patch/) bestätigt die Adresse.
 - Das Entwicklerportal `claude.ai/directory/manage` ist in der [offiziellen Checkliste](https://claude.com/docs/plugins/pre-submission-checklist) verlinkt. Der angemeldete Ablauf wurde nicht geprüft.
 - Das GitHub-Profil und das Formular für neue Issues ließen sich im Webabruf nicht direkt öffnen. Sie dienen als Kontaktwege.
 - Die Prüfung betrifft die Dokumentation. Es gab keine Installation, keinen lokalen GUI-Test und keinen Test mit API-Schlüsseln. Bei ausführbaren Beispielen wurden Befehle mit den Anleitungen verglichen. Lokale Adressen wie `localhost` sind keine externen Quellen.

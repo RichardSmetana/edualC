@@ -4,11 +4,11 @@ Jede Projektseite beschreibt den Einsatzzweck und die Installation. Gib die `/pl
 
 [Skills und Plugins unter Windows installieren](../tipps/windows-skills-plugins.md) · Menüwege, ZIP und Explorer
 
-| Eintrag | Wann hilft er? |
-|---|---|
-| [claude-mem](claude-mem.md) | Projektwissen über Sitzungen hinweg |
-| [Ponytail](ponytail.md) | Änderungsumfang klein halten |
-| [Superpowers](superpowers.md) | Größere Änderungen planen, umsetzen und prüfen |
-| [CLI-Anything](cli-anything.md) | Bestehende Software per Kommandozeile steuern |
+| Eintrag | Wann hilft er? | Repository |
+|---|---|---|
+| [claude-mem](claude-mem.md) | Projektwissen über Sitzungen hinweg | [GitHub](https://github.com/thedotmack/claude-mem) |
+| [Ponytail](ponytail.md) | Änderungsumfang klein halten | [GitHub](https://github.com/DietrichGebert/ponytail) |
+| [Superpowers](superpowers.md) | Größere Änderungen planen, umsetzen und prüfen | [GitHub](https://github.com/obra/superpowers) |
+| [CLI-Anything](cli-anything.md) | Bestehende Software per Kommandozeile steuern | [GitHub](https://github.com/HKUDS/CLI-Anything) |
 
 [Zur Startseite](../README.md)

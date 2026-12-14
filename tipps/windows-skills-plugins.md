@@ -48,13 +48,13 @@ Bei einem Download von GitHub entpackst du zuerst das Archiv. Suche den einzelne
 
 Der Katalog hängt von den verfügbaren Marktplätzen und den Freigaben deiner Organisation ab. Die folgenden Projektseiten enthalten die jeweiligen Installationswege. Befehle mit `/plugin` gehören in Claude Code, Befehle mit `npm` oder `npx` ins Terminal.
 
-| Erweiterung | Besonderheit |
-|---|---|
-| [Ponytail](../plugins/ponytail.md) | Als Plugin installieren und mit `/ponytail-help` prüfen. |
-| [Taste Skill](../skills/taste-skill.md) | Wahlweise das Plugin oder nur `design-taste-frontend` einrichten. |
-| [Claude-Mem](../plugins/claude-mem.md) | Benötigt Hooks und einen Hintergrunddienst. Nach der Installation Claude Code neu starten. |
-| [Cavemem](../werkzeuge/cavemem.md) | Separates npm-Werkzeug. Die eigenständige Entwicklung ist eingefroren. |
-| [FreeLLMAPI](../werkzeuge/freellmapi.md) | Separates Modell-Gateway mit eigener Konfiguration. |
+| Erweiterung | Besonderheit | Repository |
+|---|---|---|
+| [Ponytail](../plugins/ponytail.md) | Als Plugin installieren und mit `/ponytail-help` prüfen. | [GitHub](https://github.com/DietrichGebert/ponytail) |
+| [Taste Skill](../skills/taste-skill.md) | Wahlweise das Plugin oder nur `design-taste-frontend` einrichten. | [GitHub](https://github.com/Leonxlnx/taste-skill) |
+| [Claude-Mem](../plugins/claude-mem.md) | Benötigt Hooks und einen Hintergrunddienst. Nach der Installation Claude Code neu starten. | [GitHub](https://github.com/thedotmack/claude-mem) |
+| [Cavemem](../werkzeuge/cavemem.md) | Separates npm-Werkzeug. Die eigenständige Entwicklung ist eingefroren. | [GitHub](https://github.com/JuliusBrussee/cavemem) |
+| [FreeLLMAPI](../werkzeuge/freellmapi.md) | Separates Modell-Gateway mit eigener Konfiguration. | [GitHub](https://github.com/tashfeenahmed/freellmapi) |
 
 Stand 14. Dezember 2026. Die Menüwege sind anhand der Herstellerdokumentation beschrieben. Ein lokaler Windows-Test steht aus.
 
