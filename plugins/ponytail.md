@@ -1,14 +1,38 @@
-# Ponytail
+# Ponytail – einen Bugfix klein halten
 
-Änderungsumfang klein halten.
+Ponytail lenkt Claude auf vorhandene Funktionen, Standardbibliotheken und die kleinste Änderung, die eine Aufgabe vollständig löst. Das hilft, wenn aus einer kleinen Korrektur immer wieder ein Umbau mehrerer Module wird.
 
-Sinnvoll bei einem klar eingegrenzten Bugfix. Der Skill lenkt Claude auf vorhandene Funktionen, kleine Änderungen und vermeidbare Abstraktionen. Die gewünschte Intensität lässt sich pro Arbeitsphase anpassen.
+## Installation in Claude Code
+
+Gib die beiden Zeilen einzeln ein.
 
 ```text
 /plugin marketplace add DietrichGebert/ponytail
 /plugin install ponytail@ponytail
 ```
 
-Danach mit `/ponytail lite` beginnen. `/ponytail-help` zeigt die verfügbaren Befehle, `/ponytail off` schaltet den Modus aus. [Repository und Befehle](https://github.com/DietrichGebert/ponytail)
+## Mit einem konkreten Fehler beginnen
+
+Starte mit `/ponytail lite`. Gib anschließend das beobachtete Verhalten und ein prüfbares Ziel an.
+
+> Die Karte zeigt drei offene Vorgänge. Beim Klick erscheint die vollständige Liste. Suche zuerst die bestehende Filterfunktion. Nutze sie für Karte und Liste. Prüfe mit einer zuvor gespeicherten Suche, ob nach dem Klick genau die drei erwarteten IDs sichtbar sind.
+
+Prüfe im Diff, ob beide Ansichten dieselbe Regel verwenden. Vergleiche die IDs im Test mit den bekannten Testdaten. Drei Zeilen können auch die falschen drei Vorgänge sein.
+
+| Eingabe | Wirkung |
+|---|---|
+| `/ponytail lite` | Zurückhaltend vereinfachen |
+| `/ponytail full` | Stärker auf vermeidbaren Aufwand achten |
+| `/ponytail ultra` | Besonders konsequent vereinfachen |
+| `/ponytail-help` | Verfügbare Befehle anzeigen |
+| `/ponytail off` | Modus ausschalten |
+
+Bei einem größeren Umbau lohnt sich vorab ein eigener Plan. Lege dabei fest, welche Fehlerfälle, Prüfungen und bestehenden Schnittstellen die Lösung abdecken muss.
+
+## Erfahrungsstand und Quellen
+
+Am 14. Dezember 2026 mit der Projektdokumentation abgeglichen. Die Beispiele sind Vorschläge für den eigenen Test. Ein lokaler Installationstest steht aus.
+
+[Projekt und Befehle](https://github.com/DietrichGebert/ponytail) · [Superpowers für die Planung](superpowers.md)
 
 [Zur Bereichsübersicht](README.md)

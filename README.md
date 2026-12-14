@@ -10,6 +10,16 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 | [Skills](skills/README.md) | Einzelne Arbeitsweisen für Gestaltung, Analyse und Dateiprüfung |
 | [Werkzeuge und Integrationen](werkzeuge/README.md) | Modell-Gateways und Forschungswerkzeuge |
 
+## Welche Erweiterung passt zu meiner Aufgabe?
+
+| Aufgabe | Einstieg |
+|---|---|
+| Ein anderes Modell für eine Sitzung ausprobieren | [FreeLLMAPI](werkzeuge/freellmapi.md) |
+| Frühere Entscheidungen in Claude Code wiederfinden | [Claude-Mem](plugins/claude-mem.md) |
+| Einen Fehler mit möglichst wenig zusätzlichem Code beheben | [Ponytail](plugins/ponytail.md) |
+| Gespeicherte Beobachtungen mit mehreren Agenten nutzen | [Cavemem](werkzeuge/cavemem.md) · eigenständiges Projekt eingefroren |
+| Schrift und Layout im Browser vergleichen | [Taste Skill](skills/taste-skill.md) |
+
 ## Häufige Fragen
 
 - [Wie entwickle ich eine bestehende Anwendung schrittweise weiter?](docs/bestehende-software-weiterentwickeln.md)
@@ -23,7 +33,7 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 
 ## Projektinformationen und Mitarbeit
 
-Eigene Erkenntnisse lassen sich mit der [Anleitung für neue Einträge](CONTRIBUTING.md) ergänzen. Die übernommenen Installationsbeispiele wurden am 3. Dezember 2026 mit der Projektdokumentation abgeglichen. Ein lokaler Funktionstest steht aus.
+Eigene Erkenntnisse lassen sich mit der [Anleitung für neue Einträge](CONTRIBUTING.md) ergänzen. Den Prüfstand der fünf oben verlinkten Erweiterungen findest du direkt im jeweiligen Artikel.
 
 | Feld | Angabe |
 |---|---|
