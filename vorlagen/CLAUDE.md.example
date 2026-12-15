@@ -35,6 +35,12 @@
 - Prüfe den Diff und die tatsächlich zur Übernahme vorgesehenen Dateien.
 - Führe Veröffentlichungen und Änderungen der Git-Historie nur im vereinbarten Umfang aus.
 
+## Vereinbarte Fachregeln
+
+<!-- Je Entscheidung festhalten: Wer braucht welche Funktion, zu welchem Zweck?
+     Was darf beim Umbau nicht verändert werden? Welcher Test belegt das?
+     Verweise für größere Abläufe auf vorhandene Projekt-Skills. -->
+
 ## Abschluss
 
 - Nenne Ergebnis, geänderte Dateien, Testumgebung und Exit-Codes.

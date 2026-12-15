@@ -14,6 +14,9 @@ Die mittlere Spalte führt zum jeweiligen Projekt, die rechte zur passenden Stel
 
 | Projekt | Repository | In edualC |
 |---|---|---|
+| Impeccable | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | [Anleitung](../skills/impeccable.md) |
+| Context Mode | [mksglu/context-mode](https://github.com/mksglu/context-mode) | [Anleitung](../plugins/context-mode.md) |
+| TokenEconomizer | [microsoft/TokenEconomizer](https://github.com/microsoft/TokenEconomizer) | [Anleitung](../plugins/tokeneconomizer.md) |
 | CLI-Anything | [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) | [CLI-Anything](../plugins/cli-anything.md) |
 | Claude-Mem | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [Claude-Mem](../plugins/claude-mem.md) |
 | Myra Agents · consolidate-memory | [Myra-Agents/skills](https://github.com/Myra-Agents/skills) | [/consolidate-memory](../befehle/consolidate-memory.md) |
@@ -27,6 +30,8 @@ Die mittlere Spalte führt zum jeweiligen Projekt, die rechte zur passenden Stel
 
 | Projekt | Repository | In edualC |
 |---|---|---|
+| Playwright CLI | [microsoft/playwright-cli](https://github.com/microsoft/playwright-cli) | [Anleitung](../werkzeuge/playwright-cli.md) |
+| RTK | [rtk-ai/rtk](https://github.com/rtk-ai/rtk) | [Anleitung](../werkzeuge/rtk.md) |
 | Caveman | [JuliusBrussee/caveman](https://github.com/JuliusBrussee/caveman) | [Cavemem](../werkzeuge/cavemem.md) |
 | Cavemem | [JuliusBrussee/cavemem](https://github.com/JuliusBrussee/cavemem) | [Cavemem](../werkzeuge/cavemem.md) |
 | FreeLLMAPI | [tashfeenahmed/freellmapi](https://github.com/tashfeenahmed/freellmapi) | [FreeLLMAPI mit Claude Code ausprobieren](../werkzeuge/freellmapi.md) |

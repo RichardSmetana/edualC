@@ -34,6 +34,16 @@ Bei einer unklaren Architektur zuerst nur die Zuordnung von Dateien, Risiken und
 
 Eine verbindliche Entscheidung gehört ins Projekt. Für persönliche Rückblicke kann [Claude-Mem](../plugins/claude-mem.md) helfen. Prüfe vorab, welche Daten es erfasst. [Ponytail](../plugins/ponytail.md) passt zu begrenzten Korrekturen, [Superpowers](../plugins/superpowers.md) zu größeren Planungsaufgaben. Ohne Plugins funktioniert der Ablauf ebenfalls.
 
+## Erweiterungen einzeln vergleichen
+
+Prüfe zuerst [Modell und Verbrauch](modellwahl.md). Probiere danach jeweils eine Änderung aus.
+
+- Viele Logzeilen → [RTK](../werkzeuge/rtk.md) oder [Context Mode](../plugins/context-mode.md).
+- Wiederkehrende Fehlversuche → [TokenEconomizer](../plugins/tokeneconomizer.md).
+- Zu große Änderungen → [Ponytail](../plugins/ponytail.md) mit expliziten Abnahmekriterien.
+- Mehrstufige Planung → [Superpowers](../plugins/superpowers.md). Zusätzliche Reviews und Unteragenten im Gesamtverbrauch berücksichtigen.
+- Wiederholte Anweisungen → [Eigene Skills](../skills/eigene-skills.md). Bei [Claude-Mem](../plugins/claude-mem.md) vorab die Speicherung von Sitzungsdaten prüfen.
+
 ## Übergabe zum Kopieren
 
 ```text

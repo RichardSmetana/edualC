@@ -31,7 +31,7 @@ Bei einem größeren Umbau lohnt sich vorab ein eigener Plan. Lege dabei fest, w
 
 ## Erfahrungsstand und Quellen
 
-Am 14. Dezember 2026 mit der Projektdokumentation abgeglichen. Die Beispiele sind Vorschläge für den eigenen Test. Ein lokaler Installationstest steht aus.
+Am 14. Dezember 2026 mit der Projektdokumentation abgeglichen. Die Beispiele sind Vorschläge für den eigenen Test. In einer Windows-Installation war das Plugin aktiviert, der Start-Hook scheiterte am fehlenden Node.js im Suchpfad. Mit aktualisiertem PATH lieferte der manuelle Hook-Test Exit-Code 0. [Windows-Diagnose](../tipps/windows-plugin-fehlt.md)
 
 [Projekt und Befehle](https://github.com/DietrichGebert/ponytail) · [Superpowers für die Planung](superpowers.md)
 

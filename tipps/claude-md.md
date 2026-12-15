@@ -35,6 +35,14 @@ Eine Anweisung an Claude kann einen Dateizugriff nicht technisch blockieren. Daf
 | „Spare Tokens.“ | „Lies zuerst Einstiegspunkt und betroffenen Test. Gib beim ersten Fehler nur Ursache, Fundstelle und nächsten Prüfschritt aus.“ |
 | „Alles dokumentieren.“ | „Ändert sich ein Startbefehl, aktualisiere das Testhandbuch im selben Commit. Halte den Sitzungsstand im Issue fest.“ |
 
+## Fachentscheidungen gegen unbeabsichtigte Änderungen schützen
+
+Notiere bei wiederkehrenden Fehlvorschlägen den Nutzerzweck, die Grenze und den Test. Beispiel für ein Projekt mit bewusst erlaubter Einzelkorrektur:
+
+> Während der Erstellung darf ein einzelnes Dokument gelöscht und neu erzeugt werden. Der Schutz für das Leeren eines gesamten Bestands gilt nur für die Sammelaktion. Teste beide Wege getrennt mit synthetischen Daten.
+
+Übernimm dieses Beispiel nur nach fachlicher Klärung. Lege längere Prüfanleitungen als [eigenen Skill](../skills/eigene-skills.md) ab. [Weitere Beispiele für UI-Entscheidungen](ui-entscheidungen.md)
+
 ## Regeln auf passende Dateien begrenzen
 
 Beispiel für `.claude/rules/browser-tests.md` in einem Projekt mit einem Ordner `tests/ui/`. Passe das Pfadmuster an die tatsächliche Struktur an.

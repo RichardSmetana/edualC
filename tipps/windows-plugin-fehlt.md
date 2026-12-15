@@ -67,6 +67,21 @@ claude plugin install ponytail@ponytail --scope user
 
 Bei `ponytail@ponytail` steht links vom `@` der Plugin-Name und rechts der registrierte Marktplatzname. Die beiden Namen können unterschiedlich sein.
 
+## Plugin aktiv, aber der Start-Hook scheitert
+
+Ein installierter Marktplatz, ein aktiviertes Plugin, ein geladener Skill und ein erfolgreich ausgeführter Hook sind vier verschiedene Prüfungen. Lies zuerst die Fehlermeldung. Ruft der Hook `node` auf, prüfe in einer neuen PowerShell:
+
+```powershell
+Get-Command node -All
+node --version
+```
+
+Prüfe bei einem Bash-Hook in Git Bash zusätzlich `command -v node` und `node --version`. Fehlt Node.js, prüfe die benötigte Version. Wenn die LTS-Version geeignet ist, kannst du sie mit `winget install OpenJS.NodeJS.LTS` installieren. Beende danach die Desktop-App vollständig und starte sie neu. Ein bereits laufender Prozess kann den alten Suchpfad behalten.
+
+Prüfe in einer neuen Sitzung, ob der Start-Hook jetzt ohne Fehlermeldung läuft. Ein manuell erfolgreicher Test mit geändertem PATH belegt nur diesen Test. Diese Unterscheidung war bei [Ponytail](../plugins/ponytail.md) in einer Windows-Installation entscheidend.
+
+Bei einem lokal kopierten Skill prüfe zusätzlich den direkten Pfad zum Einstieg, etwa `Test-Path "$HOME\.claude\skills\impeccable\SKILL.md"`. Eine zusätzliche Verzeichnisebene nach dem Entpacken kann die Erkennung verhindern. Wenn Claude selbst eine Antwort liefert, obwohl der Skill fehlt, dokumentiere diesen Lauf separat.
+
 ## In der App prüfen
 
 1. Kontrolliere in PowerShell mit `claude plugin list`, ob das Plugin aktiviert ist. Bei einer abgebrochenen Installation mit **Strg+C** prüfe zuerst diese Liste.

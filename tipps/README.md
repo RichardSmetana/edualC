@@ -4,6 +4,8 @@ Wähle die Frage, die du gerade lösen möchtest.
 
 | Eintrag | Wann hilft er? |
 |---|---|
+| [Sonnet oder Opus?](modellwahl.md) | Tokens, Abo-Limits, Zeit und Ergebnis vergleichbar messen |
+| [UI-Kritik prüfen](ui-entscheidungen.md) | Löschaktionen trennen, Fachregeln erhalten und Vorschläge abnehmen |
 | [CLAUDE.md schreiben und pflegen](claude-md.md) | Projektwissen aufteilen, Regeln präzisieren und in einer neuen Sitzung prüfen |
 | [Lange Aufgaben und Übergaben](sitzungen.md) | Aufträge begrenzen, Tokens sparen und parallele Arbeiten koordinieren |
 | [Testumgebung absichern](testisolation.md) | Datenpfade, Nebenwirkungen und externe Dienste vor dem Test prüfen |

@@ -1,5 +1,11 @@
 # Quellenprüfung
 
+## Modellwahl, Erweiterungen und GUI-Praxis vom 15. Dezember 2026
+
+Die neuen [Modell- und Verbrauchshinweise](../tipps/modellwahl.md) beziehen sich auf die offizielle Dokumentation zu Befehlen, Aufwand, Kosten und Schnellmodus. Für TokenEconomizer, Context Mode, RTK, Playwright CLI und Impeccable wurden die jeweiligen Projektanleitungen herangezogen. Die [Repository-Liste](repositories.md) enthält die Direktlinks.
+
+Manuelle Beobachtungen zu Impeccable und Ponytail sind in den Artikeln gekennzeichnet. Die übrigen Installationsbeispiele sind keine Zertifizierung der Windows-Kompatibilität. Es liegt kein kontrollierter Leistungsvergleich vor.
+
 ## Ergänzung vom 15. Dezember 2026
 
 Die [neuen Praxisleitfäden](../tipps/README.md) unterscheiden dokumentierte Funktionen von empfohlenen Arbeitsweisen. Die Hinweise zu Projektanweisungen, Befehlen und Kontext beziehen sich auf die Claude-Code-Dokumentation. Weitere Quellen stehen direkt bei den Beispielen zu Git, Playwright, PHP und WCAG. Die Befehle zum Anlegen eines Worktrees und zum Übertragen eines Prüfbranches per Bundle wurden in temporären Git-Repositories ausprobiert.

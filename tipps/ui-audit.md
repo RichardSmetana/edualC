@@ -28,6 +28,12 @@ Eine bestandene Kontrastmessung deckt einen Teil der Barrierefreiheit ab. Für e
 
 Kontrast → Schrift und Abstände → verfügbare Tabellenhöhe → Spalten und Formulare → Sonderansichten. Pro Schritt eine Vergleichsversion mit klarer Abnahme erstellen. Bei Logos eine skalierbare Quelle und transparente Varianten in den tatsächlichen Symbolgrößen auf mehreren Hintergründen prüfen.
 
+## Vom Vergleich zur Abnahme
+
+Nutze für eine erste Vorschau drei unterschiedliche Aufgaben, etwa eine dichte Liste, ein langes Formular und einen Kalender. Erst nach der visuellen Auswahl die Gestaltung auf weitere Seiten übertragen. Dokumentiere bei jedem Bild Commit, abweichenden Arbeitsstand und Testprofil. Trenne Ergebnisse aus Mockups und laufender Anwendung.
+
+[UI-Entscheidungen mit Praxisbeispielen](ui-entscheidungen.md) · [Impeccable](../skills/impeccable.md) · [Playwright CLI](../werkzeuge/playwright-cli.md)
+
 ## Auftrag für eine bestehende Verwaltungsoberfläche
 
 ```text

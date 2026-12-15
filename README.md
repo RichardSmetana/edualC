@@ -20,10 +20,21 @@ Beginne mit der [ersten Bestandsaufnahme](tipps/erste-sitzung.md). Halte geprüf
 - **Fehler reproduzieren** · [Testumgebung isolieren](tipps/testisolation.md) und [Grenzfälle mit Testdaten prüfen](tipps/regressionstests.md)
 - **Änderung abnehmen** · [Oberflächen vergleichen](tipps/ui-audit.md), [Wiederherstellung prüfen](tipps/wartung.md) und [Commits trennen](tipps/git-und-hygiene.md)
 
+## Schneller arbeiten und den Verbrauch vergleichen
+
+- [Braucht Sonnet mehr Tokens als Opus?](tipps/modellwahl.md) · Modellwahl, Aufwand und ein Messblatt für zwei Testläufe
+- [Eigene Skills erstellen](skills/eigene-skills.md) · [Kopiervorlage für den UI-Vergleich](vorlagen/ui-vergleich/SKILL.md.example)
+- [Welche Vorschläge eines UI-Reviews sollte ich übernehmen?](tipps/ui-entscheidungen.md) · Belege prüfen und Fachentscheidungen schützen
+
 ## Welche Erweiterung passt zu meiner Aufgabe?
 
 | Aufgabe | Einstieg | Repository |
 |---|---|---|
+| Gestaltung kritisieren und gezielt verbessern | [Impeccable](skills/impeccable.md) | [GitHub](https://github.com/pbakaus/impeccable) |
+| Einzelne Browserabläufe schnell prüfen | [Playwright CLI](werkzeuge/playwright-cli.md) | [GitHub](https://github.com/microsoft/playwright-cli) |
+| Befehlsausgaben vor der Übergabe an Claude kürzen | [RTK](werkzeuge/rtk.md) | [GitHub](https://github.com/rtk-ai/rtk) |
+| Große Werkzeugausgaben gezielt durchsuchen | [Context Mode](plugins/context-mode.md) | [GitHub](https://github.com/mksglu/context-mode) |
+| Wiederholte Einarbeitung und Fehlversuche reduzieren | [TokenEconomizer](plugins/tokeneconomizer.md) | [GitHub](https://github.com/microsoft/TokenEconomizer) |
 | Ein anderes Modell für eine Sitzung ausprobieren | [FreeLLMAPI](werkzeuge/freellmapi.md) | [GitHub](https://github.com/tashfeenahmed/freellmapi) |
 | Frühere Entscheidungen in Claude Code wiederfinden | [Claude-Mem](plugins/claude-mem.md) | [GitHub](https://github.com/thedotmack/claude-mem) |
 | Einen Fehler mit möglichst wenig zusätzlichem Code beheben | [Ponytail](plugins/ponytail.md) | [GitHub](https://github.com/DietrichGebert/ponytail) |

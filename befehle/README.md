@@ -4,6 +4,8 @@ Gib Slash-Befehle in der interaktiven Claude-Code-Sitzung ein.
 
 | Eintrag | Wann hilft er? |
 |---|---|
+| [/model und /effort](modell-und-aufwand.md) | Modell und Denkaufwand getrennt einstellen |
+| [/context](context.md) | Belegung des aktuellen Kontextfensters untersuchen |
 | [/insights](insights.md) | „Bei welchen Aufgaben muss ich Claude oft korrigieren?“ |
 | [/doctor](doctor.md) | Installation, Konfiguration oder Erweiterungen verhalten sich unerwartet. |
 | [/skill-doctor](skill-doctor.md) | Viele Skills sind installiert. Welche belegen Kontext und welche werden tatsächlich genutzt? |

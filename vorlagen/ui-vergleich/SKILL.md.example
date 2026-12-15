@@ -1,0 +1,14 @@
+---
+name: ui-vergleich
+description: Vergleicht einen abgegrenzten Benutzerweg vor und nach einer UI-Änderung.
+disable-model-invocation: true
+---
+
+Prüfauftrag: $ARGUMENTS
+
+1. Kläre Ansicht, Benutzeraufgabe, Vergleichsstände und Abnahmekriterium. Fehlt der Auftrag, frage nach dem konkreten Benutzerweg.
+2. Lies die Projektanweisungen und den dokumentierten Teststarter. Verwende nur bestätigte isolierte Instanzen mit synthetischen Daten. Bei ungeklärtem Ziel keine App starten. Beschreibe die fehlende Voraussetzung.
+3. Prüfe zuerst eine repräsentative Ansicht. Gleiche Fenstergröße, Zoom, Schrift, Sprache, Farbschema und Daten ab. Warte auf geladene Schriften und den sichtbaren Zielzustand.
+4. Miss den Beginn der Arbeitsfläche, vollständig sichtbare Zeilen, gekürzte Beschriftungen und horizontales Scrollen. Prüfe Fokus, normale Klicks und leere Listen. Nenne fehlende Messwerte ausdrücklich.
+5. Zeige eine knappe Vorher-Nachher-Tabelle und den wichtigsten Zielkonflikt. Verwende nur bereinigte Testbilder. Gib Testbefehl, Exit-Code und ausgelassene Prüfungen an.
+6. Ändere keine Produktdateien und führe keinen Commit oder Push aus. Nutze für Messdaten den vorgesehenen temporären Testordner.
