@@ -1,6 +1,12 @@
+<p align="center">
+  <img src="assets/edualC-logo.webp" alt="edualC – Claude Code Tipps &amp; Tools" width="640">
+</p>
+
 # edualC · Tipps für Claude Code
 
-Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für die tägliche Arbeit mit Claude Code. Du kannst nach einer Aufgabe einsteigen oder einen bekannten Namen im passenden Verzeichnis nachschlagen.
+Wie richtest du Claude Code unter Windows ein? Welche Regeln gehören in die `CLAUDE.md`? Wie vergleichst du den Tokenverbrauch zweier Modelle? Hier findest du deutschsprachige Schritt-für-Schritt-Anleitungen, kopierbare Vorlagen und Links zu den Originalprojekten.
+
+**Direkt einsteigen** · [Erste Sitzung](tipps/erste-sitzung.md) · [Windows-Einrichtung](tipps/windows-skills-plugins.md) · [CLAUDE.md-Vorlage](vorlagen/CLAUDE.md.example) · [Modellwahl und Kosten](tipps/modellwahl.md)
 
 | Bereich | Was finde ich dort? |
 |---|---|
