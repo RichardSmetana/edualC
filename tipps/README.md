@@ -4,6 +4,13 @@ Wähle die Frage, die du gerade lösen möchtest.
 
 | Eintrag | Wann hilft er? |
 |---|---|
+| [CLAUDE.md schreiben und pflegen](claude-md.md) | Projektwissen aufteilen, Regeln präzisieren und in einer neuen Sitzung prüfen |
+| [Lange Aufgaben und Übergaben](sitzungen.md) | Aufträge begrenzen, Tokens sparen und parallele Arbeiten koordinieren |
+| [Testumgebung absichern](testisolation.md) | Datenpfade, Nebenwirkungen und externe Dienste vor dem Test prüfen |
+| [Regressionstests mit synthetischen Daten](regressionstests.md) | Grenzfälle, Direktaufrufe und leere Listen mit erwarteten IDs abgleichen |
+| [Oberflächen messen und verbessern](ui-audit.md) | Lesbarkeit, Kontrast, Abstände und Bedienbarkeit vor und nach Änderungen vergleichen |
+| [Git und Repository-Pflege](git-und-hygiene.md) | Gemischte Änderungen trennen, Commits übertragen und alte Versuche beurteilen |
+| [Backups und Löschfunktionen](wartung.md) | Wiederherstellung testen und unbeabsichtigtes Löschen verhindern |
 | [Skills und Plugins unter Windows installieren](windows-skills-plugins.md) | Desktop-Menüs, ZIP-Upload, lokale Ordner und Geltungsbereiche |
 | [Marktplatz sichtbar, Plugin fehlt](windows-plugin-fehlt.md) | PowerShell, CLI und Desktop mit Taste Skill oder Ponytail abgleichen |
 | [Erste Claude-Code-Sitzung im Projekt](erste-sitzung.md) | Startbefehle, Testumgebung und ersten Prüfschritt aus den Projektdateien ermitteln |

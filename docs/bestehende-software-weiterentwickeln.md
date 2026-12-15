@@ -2,6 +2,16 @@
 
 Wähle für den ersten Durchgang eine Aufgabe, die ein Benutzer tatsächlich erledigt. Verfolge sie von der Eingabe bis zum sichtbaren Ergebnis. Ein kleiner, vollständig geprüfter Ablauf liefert eine belastbare Grundlage für die nächste Änderung. Dieses Vorgehen funktioniert für Webanwendungen, Desktopprogramme, APIs und Kommandozeilenwerkzeuge.
 
+## Praxisbeispiel für einen vollständigen Durchgang
+
+Eine Übersicht meldet zwei offene Vorgänge. Beim Klick erscheinen ebenfalls zwei Zeilen. Ist der Fehler damit behoben? Erst der Vergleich der beiden IDs zeigt, ob die richtigen Vorgänge sichtbar sind.
+
+1. Lies die [Projektanweisungen](../tipps/claude-md.md) und grenze den [Auftrag](../tipps/sitzungen.md) auf diesen Benutzerweg ein.
+2. Erzeuge in einer [isolierten Testkopie](../tipps/testisolation.md) zwei offene und einen abgeschlossenen Vorgang. Setze vorher eine Suche ohne Treffer.
+3. Prüfe [Kartenklick, Direktaufruf und Nullfall](../tipps/regressionstests.md). Leite die erwarteten IDs aus den Testdaten ab. Verwende dafür keine Filterfunktion der Anwendung.
+4. Kontrolliere in der [Oberfläche](../tipps/ui-audit.md), ob der Link zum Zurücksetzen auch bei leerer Liste anklickbar bleibt.
+5. Übernimm [Fix und Regressionstest gemeinsam](../tipps/git-und-hygiene.md). Änderungen an [Backup oder Bereinigung](../tipps/wartung.md) erhalten einen eigenen Auftrag.
+
 ## Vom Istzustand zur geprüften Änderung
 
 | Schritt | Vorgehen | Ergebnis |

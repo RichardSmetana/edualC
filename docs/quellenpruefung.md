@@ -1,4 +1,10 @@
-# Quellenprüfung vom 14. Dezember 2026
+# Quellenprüfung
+
+## Ergänzung vom 15. Dezember 2026
+
+Die [neuen Praxisleitfäden](../tipps/README.md) unterscheiden dokumentierte Funktionen von empfohlenen Arbeitsweisen. Die Hinweise zu Projektanweisungen, Befehlen und Kontext beziehen sich auf die Claude-Code-Dokumentation. Weitere Quellen stehen direkt bei den Beispielen zu Git, Playwright, PHP und WCAG. Die Befehle zum Anlegen eines Worktrees und zum Übertragen eines Prüfbranches per Bundle wurden in temporären Git-Repositories ausprobiert.
+
+## Stand vom 14. Dezember 2026
 
 Geprüft wurden die von der [Startseite](../README.md) aus verlinkten Markdown-Seiten. Die Quellen stehen beim jeweiligen Thema. Von 50 verschiedenen externen Linkzielen ließen sich 46 direkt einsehen. Die vier übrigen sind unten aufgeführt. Links mit unterschiedlichen Abschnittsankern zählen separat.
 

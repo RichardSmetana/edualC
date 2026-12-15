@@ -38,4 +38,4 @@ Projektspezifische Pfade, Befunde und Prüfprotokolle gehören in das jeweilige 
 
 Ein erfolgreicher Test bestätigt die abgedeckten Fälle. Vor einem Sammellauf die übrigen Skripte und ihre Datenziele einzeln prüfen. Eine temporäre Datenbank oder ein Testserver muss tatsächlich konfiguriert sein.
 
-[Weiter zum Entwicklungsablauf](../docs/bestehende-software-weiterentwickeln.md) · [Weitere Tipps](README.md)
+[Geprüfte Erkenntnisse in CLAUDE.md festhalten](claude-md.md) · [Weiter zum Entwicklungsablauf](../docs/bestehende-software-weiterentwickeln.md) · [Weitere Tipps](README.md)

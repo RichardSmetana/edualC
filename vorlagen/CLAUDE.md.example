@@ -1,0 +1,43 @@
+# Projektanweisungen
+
+<!-- Als CLAUDE.md in den Projektstamm kopieren. Vorhandene Regeln zusammenführen.
+     Die kommentierten Felder nach der ersten Bestandsaufnahme konkretisieren. -->
+
+## Orientierung
+
+- Prüfe bei Änderungen zuerst Branch und Arbeitsstand mit git status --short --branch.
+- Verfolge den betroffenen Ablauf vom Einstieg bis zur Datenquelle.
+- Trenne belegte Fakten, Annahmen und ungeklärte Punkte.
+- Bewahre bereits vorhandene Änderungen anderer Beteiligter.
+
+<!-- Eintragen: Zweck, Laufzeit, Einstiegspunkte mit relativen Pfaden,
+     zuständige Module und Leseanlässe für weiterführende Dokumente. -->
+
+## Start und Tests
+
+<!-- Je geprüftem Befehl eine Zeile ergänzen:
+     Arbeitsverzeichnis | Befehl | Voraussetzung | Erfolgskriterium | Nebenwirkungen
+     Sinnvolle Einträge: Start der Testinstanz, schneller Test, Integration, UI. -->
+
+- Prüfe bei unbekannten Skripten die eingebundenen Module und mögliche Schreibzugriffe.
+- Nutze für Tests ausschließlich isolierte, synthetische Daten.
+- Fehlt der Nachweis der Isolation, beschränke dich auf statische Analyse.
+- Verwende keine produktiven Zugangsdaten oder externen Dienste für Tests.
+- Halte echte Daten, Schlüssel und Rohprotokolle aus Beispielen, Git und Chat heraus.
+
+## Änderungen und Abnahme
+
+- Formuliere vor der Änderung ein beobachtbares Abnahmekriterium.
+- Reproduziere Fehler mit dem kleinsten aussagekräftigen Test.
+- Prüfe denselben Fall nach der Korrektur und einen angrenzenden Normalfall.
+- Halte funktionale Änderungen, Umformatierungen und Aufräumarbeiten getrennt.
+- Aktualisiere betroffene Dokumentation und bestehende Sprachvarianten.
+- Prüfe den Diff und die tatsächlich zur Übernahme vorgesehenen Dateien.
+- Führe Veröffentlichungen und Änderungen der Git-Historie nur im vereinbarten Umfang aus.
+
+## Abschluss
+
+- Nenne Ergebnis, geänderte Dateien, Testumgebung und Exit-Codes.
+- Nenne übersprungene und fehlgeschlagene Prüfungen getrennt.
+- Unterscheide lokale Änderungen, Commit und bestätigten Remote-Stand.
+- Halte offene Entscheidungen und den nächsten Schritt in der Projektübergabe fest.

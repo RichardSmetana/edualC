@@ -12,6 +12,14 @@ Eine deutschsprachige Sammlung von Lösungen, Befehlen und Erweiterungen für di
 
 [Alle externen Repositories mit Direktlinks](docs/repositories.md)
 
+## Mit Claude Code an bestehender Software arbeiten
+
+Beginne mit der [ersten Bestandsaufnahme](tipps/erste-sitzung.md). Halte geprüfte Einstiegspunkte und Testbefehle in der [CLAUDE.md](tipps/claude-md.md) fest. Die [CLAUDE.md.example](vorlagen/CLAUDE.md.example) kannst du dafür in dein Projekt kopieren und anpassen.
+
+- **Auftrag planen** · [Entwicklungsablauf](docs/bestehende-software-weiterentwickeln.md) und [Sitzungsübergabe](tipps/sitzungen.md)
+- **Fehler reproduzieren** · [Testumgebung isolieren](tipps/testisolation.md) und [Grenzfälle mit Testdaten prüfen](tipps/regressionstests.md)
+- **Änderung abnehmen** · [Oberflächen vergleichen](tipps/ui-audit.md), [Wiederherstellung prüfen](tipps/wartung.md) und [Commits trennen](tipps/git-und-hygiene.md)
+
 ## Welche Erweiterung passt zu meiner Aufgabe?
 
 | Aufgabe | Einstieg | Repository |
