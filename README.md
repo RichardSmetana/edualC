@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/edualC-logo.webp" alt="edualC – Claude Code Tipps &amp; Tools" width="640">
+  <img src="https://cdn.jsdelivr.net/gh/RichardSmetana/edualC@00007e286dc8b806fd5b904b19075547b6ce27eb/assets/edualC-logo.png" alt="edualC – Claude Code Tipps &amp; Tools" width="640">
 </p>
 
 # edualC · Tipps für Claude Code
