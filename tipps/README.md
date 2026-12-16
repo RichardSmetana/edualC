@@ -8,6 +8,7 @@ Wähle die Frage, die du gerade lösen möchtest.
 | [UI-Kritik prüfen](ui-entscheidungen.md) | Löschaktionen trennen, Fachregeln erhalten und Vorschläge abnehmen |
 | [Doppelte Schaltflächen und Titel](ui-duplikate.md) | Echte Dopplungen von hilfreichen Abkürzungen unterscheiden und die Vorschau abnehmen |
 | [CLAUDE.md schreiben und pflegen](claude-md.md) | Projektwissen aufteilen, Regeln präzisieren und in einer neuen Sitzung prüfen |
+| [Claude Code und GPT-6.3 Astra](arbeitsteilung.md) | Wer plant, wer ändert den Code, wer prüft das Ergebnis? Mit Praxisfällen und zwei kopierbaren Aufträgen |
 | [Lange Aufgaben und Übergaben](sitzungen.md) | Aufträge begrenzen, Tokens sparen und parallele Arbeiten koordinieren |
 | [Testumgebung absichern](testisolation.md) | Datenpfade, Nebenwirkungen und externe Dienste vor dem Test prüfen |
 | [Regressionstests mit synthetischen Daten](regressionstests.md) | Grenzfälle, Direktaufrufe und leere Listen mit erwarteten IDs abgleichen |

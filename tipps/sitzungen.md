@@ -22,6 +22,8 @@ Bei einer unklaren Architektur zuerst nur die Zuordnung von Dateien, Risiken und
 - Eine zweite Sitzung kann Dokumentation prüfen oder Testfälle entwerfen. Für parallele Änderungen nutze [getrennte Arbeitsverzeichnisse](git-und-hygiene.md), eigene Ports, Sitzungsordner und Datenbestände.
 - Beende nur die selbst gestarteten Dienste. Ein erfolgreicher Abschluss braucht das tatsächliche Ergebnis samt Exit-Code.
 
+Wie sich die zweite Sitzung für eine unabhängige Prüfung einsetzen lässt, zeigt der [Praxisbericht zur Arbeitsteilung mit GPT-6.3 Astra](arbeitsteilung.md). Er enthält je einen Auftrag für Umsetzung und Review.
+
 ## Tokenverbrauch und Gedächtnis
 
 | Situation | Vorgehen |
