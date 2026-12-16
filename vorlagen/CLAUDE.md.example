@@ -41,6 +41,12 @@
      Was darf beim Umbau nicht verändert werden? Welcher Test belegt das?
      Verweise für größere Abläufe auf vorhandene Projekt-Skills. -->
 
+<!-- Optional bei Löschfunktionen: Welche Datensätze, Dateien und Einstellungen
+     gehören zum Ziel? Welche gemeinsam genutzten Ressourcen müssen erhalten bleiben?
+     Nenne einen Test für Abbruch, Erfolg und Wiederholung.
+     Optional bei UI-Änderungen: Welche alternativen Bedienwege sind beabsichtigt?
+     Prüfe Neuanlage und Bearbeitung getrennt, wenn sie ein Formular teilen. -->
+
 ## Abschluss
 
 - Nenne Ergebnis, geänderte Dateien, Testumgebung und Exit-Codes.

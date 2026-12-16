@@ -13,6 +13,8 @@ Ein Review schlägt vor, eine Löschfunktion zu entfernen. Die Nutzer brauchen s
 | „Heute zeigt den falschen Monat“ | Tatsächlich auf „Heute“ klicken und sichtbaren Zeitraum mit Browserdatum vergleichen | Ein Bild eines anderen Monats allein belegt keinen Fehler. |
 | „Technische Spalten stören“ | Sortierung, Suche, Export und benötigte Werte prüfen | Verständliche Überschriften und wählbare Spalten. Gemischte Währungen sichtbar halten. |
 
+Bei mehrfach sichtbaren Titeln oder Aktionen hilft der [Vergleich von Formularzuständen und Bedienwegen](ui-duplikate.md).
+
 ## Beispiel für eine sichere Überarbeitung
 
 1. Alle Zugangswege erfassen. Vor dem Entfernen eines Menüeintrags prüfen, ob der alternative Weg für dieselben berechtigten Nutzer erreichbar ist.

@@ -43,6 +43,20 @@ Notiere bei wiederkehrenden Fehlvorschlägen den Nutzerzweck, die Grenze und den
 
 Übernimm dieses Beispiel nur nach fachlicher Klärung. Lege längere Prüfanleitungen als [eigenen Skill](../skills/eigene-skills.md) ab. [Weitere Beispiele für UI-Entscheidungen](ui-entscheidungen.md)
 
+## Aus einem Fehler eine dauerhafte Regel ableiten
+
+„Vorsicht beim Löschen“ lässt Claude raten. Schreibe auf, was erhalten bleiben muss und wie sich das prüfen lässt. Ein Beispiel für eine Anwendung mit gemeinsam genutzten Einstellungen:
+
+```markdown
+- Beim Leeren eines Imports dürfen nur die importierten Datensätze und
+  die ausdrücklich zugeordneten Metadaten entfallen. Unabhängige und
+  unbekannte Einstellungen bleiben unverändert.
+- Teste das mit einem zusätzlichen unbekannten Schlüssel. Vergleiche
+  Schlüssel und Werte nach dem ersten und zweiten Leeren.
+```
+
+Prüfe auch benachbarte Funktionen, die denselben Zweck erfüllen. Vermerke Abweichungen als offene Befunde im Testbericht. Eine Regel in der CLAUDE.md beschreibt das gewünschte Verhalten. Ob alle vorhandenen Funktionen sie einhalten, zeigt erst der [gezielte Test](wartung.md#was-muss-nach-dem-leeren-erhalten-bleiben).
+
 ## Regeln auf passende Dateien begrenzen
 
 Beispiel für `.claude/rules/browser-tests.md` in einem Projekt mit einem Ordner `tests/ui/`. Passe das Pfadmuster an die tatsächliche Struktur an.

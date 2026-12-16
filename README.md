@@ -51,6 +51,8 @@ Beginne mit der [ersten Bestandsaufnahme](tipps/erste-sitzung.md). Halte geprüf
 
 - [Warum sehe ich den Marktplatz in PowerShell, aber das Plugin fehlt in Claude Desktop?](tipps/windows-plugin-fehlt.md)
 - [Wie installiere ich Skills und Plugins in der Windows-Oberfläche?](tipps/windows-skills-plugins.md)
+- [Welche doppelten Schaltflächen kann ich entfernen?](tipps/ui-duplikate.md)
+- [Wie prüfe ich, was beim Leeren eines Datenbestands erhalten bleibt?](tipps/wartung.md#was-muss-nach-dem-leeren-erhalten-bleiben)
 - [Wie entwickle ich eine bestehende Anwendung schrittweise weiter?](docs/bestehende-software-weiterentwickeln.md)
 - [Wie spare ich Tokens?](docs/bestehende-software-weiterentwickeln.md#tokenverbrauch-begrenzen)
 - [Wie erinnert sich Claude in der nächsten Sitzung an Entscheidungen?](docs/bestehende-software-weiterentwickeln.md#wissen-über-sitzungen-erhalten)
