@@ -27,6 +27,10 @@ Beginne mit der [ersten Bestandsaufnahme](tipps/erste-sitzung.md). Halte geprüf
 - **Fehler reproduzieren** · [Testumgebung isolieren](tipps/testisolation.md) und [Grenzfälle mit Testdaten prüfen](tipps/regressionstests.md)
 - **Änderung abnehmen** · [Oberflächen vergleichen](tipps/ui-audit.md), [Wiederherstellung prüfen](tipps/wartung.md) und [Commits trennen](tipps/git-und-hygiene.md)
 
+## Hybride KI-Entwicklung
+
+- [OpenCode, Ollama, Claude, Codex und OpenRouter kombinieren](tipps/hybride-ki-architektur.md) · Agenten, Datenschutz, Modellwahl und Speicherbudgets für lokale KI-Server
+
 ## Schneller arbeiten und den Verbrauch vergleichen
 
 - [Braucht Sonnet mehr Tokens als Opus?](tipps/modellwahl.md) · Modellwahl, Aufwand und ein Messblatt für zwei Testläufe
