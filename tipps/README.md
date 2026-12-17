@@ -11,6 +11,8 @@ Wähle die Frage, die du gerade lösen möchtest.
 | [Claude Code und GPT-6.3 Astra](arbeitsteilung.md) | Wer plant, wer ändert den Code, wer prüft das Ergebnis? Mit Praxisfällen und zwei kopierbaren Aufträgen |
 | [Lange Aufgaben und Übergaben](sitzungen.md) | Aufträge begrenzen, Tokens sparen und parallele Arbeiten koordinieren |
 | [Testumgebung absichern](testisolation.md) | Datenpfade, Nebenwirkungen und externe Dienste vor dem Test prüfen |
+| [Beträge, Summen und Uhrzeiten prüfen](formatierung.md) | Vorzeichenfehler zwischen Anzeige und Berechnung mit Node.js reproduzieren |
+| [Speicherfehler und ungespeicherte Eingaben](speicherfehler.md) | Teilfehler, verlorene Antworten und konkurrierende Änderungen testen |
 | [Regressionstests mit synthetischen Daten](regressionstests.md) | Grenzfälle, Direktaufrufe und leere Listen mit erwarteten IDs abgleichen |
 | [Oberflächen messen und verbessern](ui-audit.md) | Lesbarkeit, Kontrast, Abstände und Bedienbarkeit vor und nach Änderungen vergleichen |
 | [Git und Repository-Pflege](git-und-hygiene.md) | Gemischte Änderungen trennen, Commits übertragen und alte Versuche beurteilen |

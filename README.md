@@ -52,6 +52,9 @@ Beginne mit der [ersten Bestandsaufnahme](tipps/erste-sitzung.md). Halte geprüf
 
 - [Warum sehe ich den Marktplatz in PowerShell, aber das Plugin fehlt in Claude Desktop?](tipps/windows-plugin-fehlt.md)
 - [Wie installiere ich Skills und Plugins in der Windows-Oberfläche?](tipps/windows-skills-plugins.md)
+- [Warum zeigt die Tabelle 100 € und −90 €, aber eine Summe von 190 €?](tipps/formatierung.md)
+- [Was wurde bei einem Speicherfehler tatsächlich geschrieben?](tipps/speicherfehler.md)
+- [Was machen Copy, Review, Audit und Board bei Ponytail?](plugins/ponytail.md#die-leiste-in-claude-code)
 - [Welche doppelten Schaltflächen kann ich entfernen?](tipps/ui-duplikate.md)
 - [Wie prüfe ich, was beim Leeren eines Datenbestands erhalten bleibt?](tipps/wartung.md#was-muss-nach-dem-leeren-erhalten-bleiben)
 - [Wie entwickle ich eine bestehende Anwendung schrittweise weiter?](docs/bestehende-software-weiterentwickeln.md)

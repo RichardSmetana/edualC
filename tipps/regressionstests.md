@@ -46,6 +46,14 @@ Beginne mit vollständig erfundenen Daten. Falls später Verteilungen nötig sin
 - **Testläufe:** Erfasse Befehl, Umgebung, Commit, lokale Abweichungen, Exit-Code und übersprungene Fälle. Verwende den dokumentierten Exit-Code. Prüfe zusätzlich, ob die erwarteten Fälle ausgeführt wurden. Ein Test mit leerer Eingabemenge kann grün bleiben.
 - **Automatisierung:** Ein gemeinsamer Teststarter soll die Fehlercodes der Teilprozesse weitergeben. Führe schnelle Tests zuerst aus. Halte lange Browser- und Lasttests getrennt und archiviere bei Fehlern nur bereinigte Belege.
 
+## Drei Gegenproben über mehrere Komponenten hinweg
+
+- **Geldbeträge** · [Einzelwerte und Saldo](formatierung.md) mit einem positiven und einem negativen Betrag vergleichen. Prüfe, welches Feld die Summenfunktion tatsächlich erhält.
+- **Speichern** · [Fehler vor und nach dem Commit](speicherfehler.md) getrennt auslösen. Lies den gespeicherten Stand unabhängig vom geöffneten Formular.
+- **Datei-Upload** · In einer isolierten Kopie eine bekannte synthetische CSV über die Dateiauswahl hochladen. Vergleiche die Dateigröße vor dem Versand und am Server. Die Gesamtgröße der Multipart-Anfrage enthält zusätzliche Felder und Begrenzungen. Prüfe anschließend die importierten Werte nach einem Neuladen.
+
+Bei einem untersuchten Upload kam laut Testbericht eine 54 Byte große Testdatei über den Netzwerkfilter des Testwerkzeugs mit 0 Byte an. Der direkte lokale Kontrollversuch übertrug alle 54 Byte. Wer nur den Dateidialog prüft oder die Serverantwort simuliert, übersieht den Unterschied. Bewahre die Netzwerksperre einschließlich der Prüfung von Weiterleitungen. Verwende ausschließlich bekannte Testdateien.
+
 ## Kopierbarer Review-Auftrag
 
 ```text

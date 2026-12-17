@@ -57,6 +57,18 @@ Notiere bei wiederkehrenden Fehlvorschlägen den Nutzerzweck, die Grenze und den
 
 Prüfe auch benachbarte Funktionen, die denselben Zweck erfüllen. Vermerke Abweichungen als offene Befunde im Testbericht. Eine Regel in der CLAUDE.md beschreibt das gewünschte Verhalten. Ob alle vorhandenen Funktionen sie einhalten, zeigt erst der [gezielte Test](wartung.md#was-muss-nach-dem-leeren-erhalten-bleiben).
 
+## Zwei kurze Regeln für datenreiche Oberflächen
+
+```markdown
+- Bildschirmwerte erst bei der Ausgabe formatieren. Sortierung und Summen
+  verwenden fachlich passende Rohwerte. Bei Beträgen Vorzeichen und Währung
+  prüfen. Export und Druckvorlagen getrennt abnehmen.
+- Bei Speicherfehlern den Zustand der Datenbank unabhängig vom Formular
+  prüfen. Eine verlorene Antwort kann auch nach erfolgreichem Commit auftreten.
+```
+
+Übernimm nur passende Regeln und verlinke im eigenen Projekt den jeweiligen Regressionstest. [Beispiel für Summen](formatierung.md) · [Beispiel für Speicherfehler](speicherfehler.md)
+
 ## Regeln auf passende Dateien begrenzen
 
 Beispiel für `.claude/rules/browser-tests.md` in einem Projekt mit einem Ordner `tests/ui/`. Passe das Pfadmuster an die tatsächliche Struktur an.

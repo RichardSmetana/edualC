@@ -24,7 +24,7 @@ Die Übergabe erfolgte über kopierte Aufträge und Berichte. Wo ein gemeinsamer
 - **Git und Testberichte abgleichen.** Astra prüfte Arbeitsverzeichnis, Commit-Reihenfolge, Dateiumfang und ausgewählte Diffs. Die vollständigen PHP- und Browserläufe wurden von Claude Code gemeldet. Astra hat sie bei diesem Review nicht selbst wiederholt.
 - **Wissen weitergeben.** Während Claude Code an der Anwendung arbeitete, pflegte Astra verallgemeinerte Anleitungen, Vorlagen und Links in edualC ein und las die veröffentlichten Dateien zur Kontrolle zurück.
 
-## Drei Fälle, in denen die Aufteilung geholfen hat
+## Vier Fälle, in denen die Aufteilung geholfen hat
 
 ### 1. Ein bestandener Test übersieht verlorene Einstellungen
 
@@ -38,7 +38,11 @@ Bei einer Neuanlage führten zwei Abbruchknöpfe zur selben Funktion. Beim Bearb
 
 ### 3. Ein erfolgreicher Lauf lässt eine Frage offen
 
-Die Tests für den Eingabefokus bestanden. Beim Lesen des Diffs fiel auf, dass die Wiederherstellung getippter Werte ausdrücklich für die Neuanlage vorgesehen war. Ob Änderungen an bestehenden Datensätzen beim Wechsel der Ansicht erhalten bleiben, brauchte einen eigenen Test. Daraus entstand der Folgeauftrag zum Schutz ungespeicherter Eingaben. **Der Auftrag allein belegt noch keine Umsetzung.**
+Die Tests für den Eingabefokus bestanden. Beim Lesen des Diffs fiel auf, dass die Wiederherstellung getippter Werte ausdrücklich für die Neuanlage vorgesehen war. Ob Änderungen an bestehenden Datensätzen beim Wechsel der Ansicht erhalten bleiben, brauchte einen eigenen Test. Daraus entstand der Folgeauftrag zum Schutz ungespeicherter Eingaben. Im anschließenden Test scheiterte der letzte von mehreren Schreibvorgängen. Die Eingaben blieben sichtbar, obwohl bereits ein Teil der Daten gespeichert war. Der [Prüfplan für Speicherfehler](speicherfehler.md) trennt diese Beobachtungen.
+
+### 4. Die Einzelprüfung besteht, die Summe bleibt falsch
+
+Die erste Fassung bestand 69 Prüfungen für Anzeigeformate. Astra führte anschließend die Funktionen für Betragsvergleich und Summierung gemeinsam mit zwei synthetischen Werten aus. Für 100 und −90 ergab sich 190. Claude Code stellte die Summenbildung auf den gespeicherten Betrag mit Vorzeichen um. Beim erneuten Vergleich lieferten die beiden Rechenwege 190 und 10. Das [ausführbare Beispiel](formatierung.md) zeigt, wie man den Unterschied mit wenigen Zeilen nachstellt.
 
 ## Wann lohnt sich der zweite Durchgang?
 
@@ -84,6 +88,6 @@ Empfiehl abschließend genau den nächsten sinnvollen Schritt.
 
 Übermittle nur freigegebene Ausschnitte. Entferne echte Datensätze, Zugangsdaten, persönliche Pfade und identifizierende Bildinhalte. Nutze für Screenshots eine [isolierte Testkopie](testisolation.md). Wenn zwei Sitzungen parallel arbeiten, sollte nur eine denselben Code verändern. Halte den geprüften Commit und lokale Abweichungen fest, damit die Abnahme zum getesteten Stand passt.
 
-**Erfahrungsstand vom 16. Dezember 2026** · Grundlage sind Projektaufträge, lokale Git-Vergleiche, ausgewählte Quelltexte, Screenshots und die abgegebenen Testberichte. Die beiden Kopiervorlagen sind verallgemeinerte Beispiele. Der Bericht erlaubt keine Rangfolge der Modelle.
+**Erfahrungsstand vom 17. Dezember 2026** · Grundlage sind Projektaufträge, lokale Git-Vergleiche, ausgewählte Quelltexte, Screenshots und die abgegebenen Testberichte. Die beiden Kopiervorlagen sind verallgemeinerte Beispiele. Der Bericht erlaubt keine Rangfolge der Modelle.
 
 [Git-Stand prüfen](git-und-hygiene.md) · [Regressionstests](regressionstests.md) · [Alle Tipps](README.md)

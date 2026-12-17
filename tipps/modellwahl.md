@@ -39,6 +39,12 @@ Das sind Vorschläge für einen Versuch. Im Modellmenü oder mit [`/model` und `
 
 **Beispiel mit fiktiven Zahlen.** Ein erster Versuch benötigt 30.000 Tokens, zwei Korrekturen weitere 25.000 und 20.000. Ein anderer Lauf erreicht das gleiche Ergebnis mit 60.000 Tokens. Der zweite Lauf verbraucht 15.000 Tokens weniger. Für einen Preisvergleich fehlen noch Tarif und Aufteilung der Tokens.
 
+## Zwei Zwischenstände derselben Sitzung auswerten
+
+Zeigt ein Werkzeug zuerst 7,5 Millionen und später 8,7 Millionen verarbeitete Tokens für dieselbe laufende Sitzung, beträgt die Differenz rund 1,2 Millionen. Die beiden Gesamtstände zu addieren würde den ersten Teil doppelt zählen. Bei gerundeten Anzeigen bleibt auch die Differenz eine Näherung.
+
+Mit [Copy in Ponytail](../plugins/ponytail.md#die-leiste-in-claude-code) kannst du vor und nach einem Arbeitsschritt die Aufschlüsselung sichern. Vergleiche nur dieselbe Sitzung und denselben Zählerumfang. Trenne Testlaufzeit, Implementierung und zusätzliche Reviews. Entferne vor dem Teilen Projektname, Sitzungstitel und Sitzungskennung. Für eine öffentliche Dokumentation genügen meist gerundete Werte.
+
 ## Wo zuerst optimieren?
 
 - Viele erfolgreiche Testzeilen → lokal zusammenfassen. Exit-Code, Fehler und übersprungene Tests beibehalten.
