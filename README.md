@@ -22,6 +22,7 @@ Wie richtest du Claude Code unter Windows ein? Welche Regeln gehören in die `CL
 
 Beginne mit der [ersten Bestandsaufnahme](tipps/erste-sitzung.md). Halte geprüfte Einstiegspunkte und Testbefehle in der [CLAUDE.md](tipps/claude-md.md) fest. Die [CLAUDE.md.example](vorlagen/CLAUDE.md.example) kannst du dafür in dein Projekt kopieren und anpassen.
 
+- **Handbücher pflegen** · [Aus gemeinsamen Quellen mehrere Handbücher erzeugen und prüfen](tipps/dynamische-dokumentation.md)
 - **Praxisbericht** · [Wie Claude Code und GPT-6.3 Astra Planung, Umsetzung und Review aufteilen](tipps/arbeitsteilung.md)
 - **Auftrag planen** · [Entwicklungsablauf](docs/bestehende-software-weiterentwickeln.md) und [Sitzungsübergabe](tipps/sitzungen.md)
 - **Fehler reproduzieren** · [Testumgebung isolieren](tipps/testisolation.md) und [Grenzfälle mit Testdaten prüfen](tipps/regressionstests.md)
