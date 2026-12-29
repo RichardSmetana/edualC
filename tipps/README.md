@@ -16,6 +16,8 @@ Wähle die Frage, die du gerade lösen möchtest.
 | [Regressionstests mit synthetischen Daten](regressionstests.md) | Grenzfälle, Direktaufrufe und leere Listen mit erwarteten IDs abgleichen |
 | [Oberflächen messen und verbessern](ui-audit.md) | Lesbarkeit, Kontrast, Abstände und Bedienbarkeit vor und nach Änderungen vergleichen |
 | [Git und Repository-Pflege](git-und-hygiene.md) | Gemischte Änderungen trennen, Commits übertragen und alte Versuche beurteilen |
+| [Sicherungen wiederherstellen und Uploadfehler](upload-und-restore.md) | JSON-Fehler, HTTP-Limits, lokale Kennungen und vollständige Restore-Tests prüfen |
+| [Dynamische Handbücher](dynamische-dokumentation.md) | Gemeinsame Quellen, Freigaben, Cache-Invalidierung und PDF-Prüfung |
 | [Backups und Löschfunktionen](wartung.md) | Wiederherstellung testen und unbeabsichtigtes Löschen verhindern |
 | [Skills und Plugins unter Windows installieren](windows-skills-plugins.md) | Desktop-Menüs, ZIP-Upload, lokale Ordner und Geltungsbereiche |
 | [Marktplatz sichtbar, Plugin fehlt](windows-plugin-fehlt.md) | PowerShell, CLI und Desktop mit Taste Skill oder Ponytail abgleichen |

@@ -54,6 +54,17 @@ Prüfe, welche Kopie des Skripts tatsächlich läuft. Verknüpfungen, externe St
 
 Lege Sicherungen außerhalb von Webverzeichnissen, Alias-Zielen und Git ab. Beschränke Zugriff und Aufbewahrung. Prüfe die Rücksicherung in einer abgeschotteten Umgebung mit synthetischen Daten. Vergleiche Datensätze, zugehörige Dateien und Referenzen. Eine fehlerfreie Archivprüfung allein bestätigt diesen Ablauf noch nicht.
 
+Für HTTP-Fehler, Uploadgrenzen, lokale Installationskennungen und Restore-Regressionstests siehe [Sicherungen wiederherstellen und Uploadfehler untersuchen](upload-und-restore.md).
+
+## Offline-Sicherung und Betriebssystemskripte prüfen
+
+- Einen laufenden Backupdienst nur kontrolliert anhalten: laufende Aufgaben und einen unbekannten Dienstzustand konservativ behandeln, den vorherigen Dienstzustand merken und die Wiederanlaufstrategie auch bei Fehlern testen.
+- Datenträger anhand stabiler Kennungen und des erwarteten Dateisystems prüfen. Eine fehlende oder falsche USB-Platte darf niemals dazu führen, dass stattdessen in das ungemountete Verzeichnis auf der Systemplatte geschrieben wird.
+- Ein deduplizierter Btrfs-Bestand benötigt eine Sicherungsmethode, die relevante Dateisystemeigenschaften erhält. Plain-Dateikopien nach NTFS stellen diese Eigenschaften nicht automatisch wieder her. Prüfe gemeinsam genutzte Blöcke, Snapshot-Abhängigkeiten, Hardlinks, Sparse-Dateien, Rechte und Attribute. Bei dateisystemübergreifendem Transport sind geeignete Container oder Stream-Archive eine mögliche Lösung.
+- Vor Abschaltung/Trennung der Platte erfolgreiche Prüfung, Schreibabschluss und Aushängen kontrollieren. USB-Port-Deaktivierung, Motor-Standby und tatsächliche Stromunterbrechung sind getrennt zu messen.
+- **Pipeline-Fehler einzeln auswerten.** In einem Praxistest endete ein Btrfs-Sender mit SIGPIPE, während der Empfänger Exit-Code 0 lieferte. Die genaue Ursache blieb offen. Die getrennte Verarbeitung des Metadatenstroms über eine temporäre Datei erlaubte es, beide Befehle einzeln zu prüfen. Das ist bei kleinen, kontrollierten Prüfströmen hilfreich. Für große Datenströme müssen Speicherbedarf und Sicherheit der temporären Ablage berücksichtigt werden. Ein erfolgreicher letzter Pipeline-Befehl beweist keinen vollständigen vorherigen Transfer.
+- **Teststufen unterscheiden.** Simulierte Dienste, Loop-Geräte in einer Wegwerf-VM, echte Hardware und eine vollständige Rücksicherung auf ein separates Ziel prüfen unterschiedliche Risiken. Ein Hardwaretest einer Voll- und Folgesicherung belegt nicht automatisch die Wiederherstellung des gesamten Backupbestands. Protokolliere jeweils den getesteten Versionsstand.
+
 ## Auftrag zum Kopieren
 
 ```text

@@ -31,6 +31,15 @@ Beispiel aus einem Testlauf mit 522 erfassten Elementen. Für 438 gab es eine Er
 - Erzeuge Screenshots ausschließlich mit synthetischen Testdaten. Prüfe auch eingebettete Bilder, QR-Codes und Dateieigenschaften vor der Veröffentlichung.
 - Provoziere einen Fehler in einer Testkopie, etwa durch Entfernen eines verlinkten Bildes. Die Prüfung muss den betroffenen Baustein melden.
 
+## Prüfstatus und Cache in derselben Sitzung
+
+Prüfe insbesondere Abläufe, in denen ein Generator einen Freigabestatus liest, eine Bestätigung speichert und danach im selben Prozess nochmals den Status abfragt. Ein veralteter In-Memory-Cache kann weiterhin den vorherigen Wert liefern, obwohl die Datei korrekt aktualisiert wurde.
+
+- Teste die Zustandsänderung mit anschließendem erneuten Lesen **ohne Prozessneustart**.
+- Vergleiche das Ergebnis mit einem neuen Prozess und mit einem vollständigen Neuaufbau.
+- Unterscheide die automatisch inventarisierten, nur im Inventar aufgeführten und redaktionell beschriebenen Einträge. Markiere eine fehlende fachliche Abnahme ausdrücklich.
+- Unterscheide bei PDF-Kontrollen eine gerenderte Seitenübersicht (z. B. Kontaktbogen), die Kontrolle ausgewählter Seiten in Originalgröße und eine vollständige visuelle Seitenprüfung. Protokolliere welche Prüfung tatsächlich erfolgt ist.
+
 ## Kurze Ergänzung für CLAUDE.md
 
 ```markdown

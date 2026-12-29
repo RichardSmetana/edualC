@@ -31,7 +31,8 @@
 - Reproduziere Fehler mit dem kleinsten aussagekräftigen Test.
 - Prüfe denselben Fall nach der Korrektur und einen angrenzenden Normalfall.
 - Halte funktionale Änderungen, Umformatierungen und Aufräumarbeiten getrennt.
-- Aktualisiere betroffene Dokumentation und bestehende Sprachvarianten.
+- Prüfe bei Backup-Änderungen den vollständigen Restore-Rundlauf, Rückfall und lokale Installationskennungen. Teste Uploadgrenzen über die vorgesehene Web-SAPI.
+- Aktualisiere betroffene Dokumentation und bestehende Sprachvarianten. Trenne automatisch erfasste, beschriebene und fachlich bestätigte Funktionen.
 - Prüfe den Diff und die tatsächlich zur Übernahme vorgesehenen Dateien.
 - Führe Veröffentlichungen und Änderungen der Git-Historie nur im vereinbarten Umfang aus.
 
